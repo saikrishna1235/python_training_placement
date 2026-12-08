@@ -10,4 +10,10 @@ class CircularQueue:
     def enqueue(self,val):
         newNode = Node(val)
         if self.front is None:
-            
+            self.front = newNode
+            self.rear = newNode
+            newNode.addr = self.front
+        else:
+            self.rear.addr = newNode
+            self.rear = newNode
+            self.rear.addr = self.front
