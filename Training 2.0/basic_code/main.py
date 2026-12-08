@@ -239,3 +239,4 @@
 #     result+=digit**count
 #     n=n//10
 # print(result==n)
+
