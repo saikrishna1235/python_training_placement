@@ -52,3 +52,4 @@ def party():
     print("Total cost:", cost)
     print(total_serve==0)
 party()
+# l53 l1109 l56
