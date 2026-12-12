@@ -7,7 +7,14 @@ def heap(i,num):
         if(a[parent]>a[i]):
             a[parent],a[i]=a[i],a[parent]
         i=parent  # i=0
+newlist=[]
+def heapsort():
+    for i in range(len(a)):
+        d=delete(0,len(a))
+        newlist.append(d)
+    print(newlist) 
 def delete(i,size):
+    delval=a[0]
     a[i]=a[size-1]
     size-=1
     a.pop()
@@ -24,11 +31,8 @@ def delete(i,size):
             break;
         a[i],a[smallest]=a[smallest],a[i]
         i=smallest
+    return delval
 for i in range(size): #0  1  2  3  4
     num=int(input())  # 6  4 9  3  2
     heap(i,num) # 4,2
-print(a)
-delete(0,len(a))   # 5
-print(a)
-delete(0,len(a))
-print(a)
+heapsort()
