@@ -1,0 +1,44 @@
+BUILTIN FUNCTIONS :
+import heapq
+Function	Purpose	Time complexity
+heapify(a)	Convert list into heap	O(N)
+heappush(a, x)	Insert an element	O(log N)
+heappop(a)	Remove smallest element	O(log N)
+a[0]	Access smallest element	O(1)
+heapreplace(a, x)	Remove minimum and insert new element	O(log N)
+heappushpop(a, x)	Insert and remove minimum	O(log N)
+nlargest(k, a)	Find K largest elements	O(N log K)*
+nsmallest(k, a)	Find K smallest elements	O(N log K)*
+
+Max Heap functions
+Min Heap	Max Heap
+heapify(a)	heapify_max(a)
+heappush(a, x)	heappush_max(a, x)
+heappop(a)	heappop_max(a)
+heapreplace(a, x)	heapreplace_max(a, x)
+heappushpop(a, x)	heappushpop_max(a, x)
+
+
+
+
+
+
+S.No.	LeetCode ID	Problem Name	Difficulty
+1	53	Maximum Subarray	Medium
+2	918	Maximum Sum Circular Subarray	Medium
+3	1749	Maximum Absolute Sum of Any Subarray	Medium
+4	370	Range Addition	Medium
+5	1109	Corporate Flight Bookings	Medium
+6	1094	Car Pooling	Medium
+7	2381	Shifting Letters II	Medium
+8	904	Fruit Into Baskets	Medium
+9	1004	Max Consecutive Ones III	Medium
+10	42	Trapping Rain Water	Hard
+11	189	Rotate Array	Medium
+12	881	Boats to Save People	Medium
+13	15	3Sum	Medium
+14	75	Sort Colors	Medium
+15	2161	Partition Array According to Given Pivot	Medium
+16	56	Merge Intervals	Medium
+17	57	Insert Interval	Medium
+18	31	Next Permutation	Medium
