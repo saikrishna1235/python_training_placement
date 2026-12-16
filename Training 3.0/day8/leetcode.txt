@@ -1,0 +1,12 @@
+LC No.	Problem	Approx. lines
+2236	Root Equals Sum of Children	1
+104	Maximum Depth	3
+100	Same Tree	6
+226	Invert Binary Tree	5
+700	Search in a BST	7
+965	Univalued Binary Tree	5
+938	Range Sum of BST	6
+617	Merge Two Binary Trees	8
+404	Sum of Left Leaves	7
+222	Count Complete Tree Nodes	3
+112	Path Sum	6
