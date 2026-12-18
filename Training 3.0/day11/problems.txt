@@ -10,3 +10,10 @@ LC No.	Problem Name	Concept	Difficulty
 547	Number of Provinces	BFS, Connected Components	Medium
 200	Number of Islands	Matrix BFS, Connected Components	Medium
 994	Rotting Oranges	Multi-source BFS	Medium
+133
+785
+695
+130
+127
+1926
+1091
