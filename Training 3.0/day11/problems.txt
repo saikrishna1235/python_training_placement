@@ -1,0 +1,12 @@
+LC No.	Problem Name	Concept	Difficulty
+1791	Find Center of Star Graph	Edge List, Degree	Easy
+997	Find the Town Judge	Indegree, Outdegree	Easy
+1436	Destination City	Directed Graph	Easy
+2923	Find Champion I	Adjacency Matrix	Easy
+463	Island Perimeter	Matrix, Neighbour Checking	Easy
+1557	Minimum Number of Vertices to Reach All Nodes	Indegree	Medium
+1971	Find if Path Exists in Graph	Adjacency List, BFS	Easy
+841	Keys and Rooms	BFS, Visited Nodes	Medium
+547	Number of Provinces	BFS, Connected Components	Medium
+200	Number of Islands	Matrix BFS, Connected Components	Medium
+994	Rotting Oranges	Multi-source BFS	Medium
