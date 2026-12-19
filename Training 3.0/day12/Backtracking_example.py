@@ -6,4 +6,4 @@ def fun(n,path):
         path.append(i)
         fun(n-1,path)
         path.pop()
-fun(2,[])
+fun(2,[])   
