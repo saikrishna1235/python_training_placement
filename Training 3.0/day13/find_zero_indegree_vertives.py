@@ -1,0 +1,24 @@
+graph = {
+    0: [2,4],
+    1: [2],
+    2: [3],
+    3: [],
+    4: [3]
+}
+
+def topological_sort(graph):
+    d={}
+#    d={u:0 for u in graph}
+    for u in graph:
+        d[u]=0
+    for u in graph:
+        for v in graph[u]:
+            d[v]+=1
+    q=[]
+    ans=[]
+    for i in d:
+        if d[i] == 0:
+            q.append(i)
+    print("Zero Indegree Vertices are : ",q)
+    
+topological_sort(graph)

@@ -1,0 +1,13 @@
+LC No.	Problem Name	Concept
+207
+Course Schedule	Cycle Detection
+210
+Course Schedule II	Topological Ordering
+802
+Find Eventual Safe States	Reverse Graph + Kahn's
+2115
+Find All Possible Recipes from Given Supplies	Dependency Resolution
+1462
+Course Schedule IV	Topological Sort + Reachability
+851
+Loud and Rich	Topological Sort
